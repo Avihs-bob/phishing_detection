@@ -1,0 +1,217 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Security Warning</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    height:100vh;
+    background: radial-gradient(circle at center,#220000,#000000);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+/* warning container */
+
+.container{
+    width:720px;
+    background:#111;
+    border-radius:12px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(255,0,0,0.5);
+}
+
+/* animated warning pulse */
+
+.warning-icon{
+    font-size:70px;
+    color:red;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);opacity:1;}
+    50%{transform:scale(1.2);opacity:0.6;}
+    100%{transform:scale(1);opacity:1;}
+}
+
+.title{
+    font-size:32px;
+    margin-top:10px;
+    color:#ff4040;
+}
+
+.subtitle{
+    font-size:18px;
+    margin-bottom:25px;
+    color:#ddd;
+}
+
+/* risk score */
+
+.risk-box{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:8px;
+    margin-bottom:25px;
+}
+
+.risk-score{
+    font-size:40px;
+    color:#ff4444;
+    font-weight:bold;
+}
+
+/* progress bar */
+
+.progress-container{
+    margin-top:25px;
+    text-align:left;
+}
+
+.stage{
+    margin:10px 0;
+}
+
+.bar{
+    height:8px;
+    background:#333;
+    border-radius:5px;
+}
+
+.fill{
+    height:8px;
+    background:red;
+    border-radius:5px;
+}
+
+/* information blocks */
+
+.info{
+    background:#1f1f1f;
+    border-left:5px solid red;
+    padding:20px;
+    margin-top:25px;
+    text-align:left;
+    line-height:1.6;
+}
+
+.learn{
+    background:#0f1a26;
+    border-left:5px solid #00bfff;
+    padding:20px;
+    margin-top:25px;
+    text-align:left;
+}
+
+/* button */
+
+button{
+    margin-top:30px;
+    padding:12px 28px;
+    font-size:16px;
+    border:none;
+    background:#ff2a2a;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#cc0000;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="warning-icon">⚠</div>
+
+<div class="title">Phishing Attack Simulation</div>
+
+<div class="subtitle">
+You interacted with a simulated phishing attack.
+</div>
+
+<!-- Risk Score -->
+
+<div class="risk-box">
+
+<div>User Security Risk Score</div>
+
+<div class="risk-score">85%</div>
+
+<div>High Risk Behavior Detected</div>
+
+</div>
+
+<!-- Attack Progress -->
+
+<div class="progress-container">
+
+<strong>Attack Simulation Stages</strong>
+
+<div class="stage">
+User Clicked Phishing Link
+<div class="bar">
+<div class="fill" style="width:100%"></div></div>
+</div>
+
+<div class="stage">
+Credentials Submitted
+<div class="bar">
+    <div class="fill" style="width:100%"></div></div>
+</div>
+
+<div class="stage">
+Account Compromise Risk
+<div class="bar"><div class="fill" style="width:80%"></div></div>
+</div>
+
+</div>
+
+<!-- Explanation -->
+
+<div class="info">
+
+<strong>What Happened?</strong><br><br>
+
+You clicked a phishing email link and entered credentials into a fake login page.
+
+In a real cyberattack, this could allow attackers to steal your login details and gain unauthorized access to your accounts.
+
+</div>
+
+<div class="learn">
+
+<strong>How To Avoid Phishing Attacks:</strong>
+
+<ul>
+<li>Always check the website URL before entering credentials.</li>
+<li>Do not trust urgent emails asking for verification.</li>
+<li>Check the sender’s email address carefully.</li>
+<li>Avoid clicking suspicious links in emails.</li>
+<li>Enable multi-factor authentication when possible.</li>
+</ul>
+
+</div>
+
+<button onclick="window.location.href='/login'">
+Return to Login Page
+</button>
+
+</div>
+
+</body>
+</html>
+```

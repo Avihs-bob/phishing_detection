@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SecureTrust Bank - NetBanking</title>
+<style>body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.left-section {
+    width: 50%;
+    background: linear-gradient(135deg, #0a2a66, #123b91);
+    color: white;
+    padding: 60px;
+}
+
+.left-section h1 span {
+    color: #4fc3f7;
+}
+
+.alert-box {
+    background-color: #1c3d8c;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 8px;
+}
+
+.know-more {
+    margin-top: 30px;
+    padding: 12px 30px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    cursor: pointer;
+}
+
+.right-section {
+    width: 50%;
+    background: #f5f6fa;
+    padding: 60px;
+}
+
+.right-section h2 {
+    margin-bottom: 10px;
+}
+
+.powered {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-btn {
+    margin-top: 30px;
+    padding: 12px;
+    background-color: #0a2a66;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #123b91;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left-section">
+        <h1>If you are receiving a call from <span>1800-XXX-XXX</span></h1>
+        <p>This is an important service or account-related call from SecureTrust Bank.</p>
+
+        <div class="alert-box">
+            <h2>Digital Arrest is Fake!</h2>
+            <p>Official authorities will never demand payment or ask you to transfer funds over a video call.</p>
+        </div>
+
+        <button class="know-more">Know More</button>
+    </div>
+
+    <div class="right-section">
+        <h2>Welcome to NetBanking</h2>
+        <p class="powered">Powered by SecureTrust Digital Services</p>
+
+   <form method="POST" action="">
+    <label>Customer ID / User ID</label>
+    <input type="text" name="username" required>
+
+    <label>Password</label>
+    <input type="password" name="password" required>
+
+    <button type="submit">Login</button>
+</form>
+
+</div>
+
+</body>
+</html>

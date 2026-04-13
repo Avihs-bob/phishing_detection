@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ML Phishing Detection</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            padding: 40px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+            max-width: 700px;
+            margin: auto;
+        }
+
+        textarea {
+            width: 100%;
+            height: 150px;
+            padding: 10px;
+            font-size: 14px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            resize: none;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 25px;
+            font-size: 15px;
+            background-color: #0a2a66;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #08306b;
+        }
+
+        .result {
+            margin-top: 25px;
+            padding: 15px;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .phishing {
+            background-color: #ffe6e6;
+            color: #b30000;
+            border: 1px solid #ff4d4d;
+        }
+
+        .legitimate {
+            background-color: #e6ffe6;
+            color: #006600;
+            border: 1px solid #33cc33;
+        }
+
+        .confidence {
+            margin-top: 8px;
+            font-size: 15px;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Machine Learning Based Phishing Detection</h2>
+
+    <form method="POST">
+        <textarea name="email_text" placeholder="Paste email content here..." required></textarea>
+        <br>
+        <button type="submit">Analyze Email</button>
+    </form>
+
+    {% if prediction %}
+        <div class="result 
+            {% if prediction == 'Phishing Email' %}
+                phishing
+            {% else %}
+                legitimate
+            {% endif %}
+        ">
+            Prediction: {{ prediction }}
+
+            {% if confidence %}
+                <div class="confidence">
+                    Confidence: {{ confidence }}%
+                </div>
+            {% endif %}
+        </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
